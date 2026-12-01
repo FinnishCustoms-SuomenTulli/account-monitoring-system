@@ -1,5 +1,5 @@
 
-# fin.sec.001.01
+# Code lists in fin.sec.001.01
 
 ### CustomerRightRestrictionCode
 
@@ -57,7 +57,7 @@ ITAV|Available balance calculated in the course of the account servicer's busine
 ITBD|Balance calculated in the course of the account servicer's business day, at the time specified, and subject to further changes during the business day|Päivän sisäinen kirjaussaldo|
 PRCD|Balance of the account at the previously closed account reporting period|Edellisen päivän loppukirjaussaldo|
 
-# semt.002.001.12
+# Code lists in semt.002.001.12
 
 ### StatementBasis1Code
 
@@ -104,7 +104,7 @@ Code|Description|Kuvaus
 0031|Technical restriction for liquidation|Tekninen rajoitus selvitykselle|
 0098|General restriction|Yleinen rajoitus|
 
-# semt.017.001.14
+# Code lists in semt.017.001.14
 
 ### StatementBasis2Code
 
