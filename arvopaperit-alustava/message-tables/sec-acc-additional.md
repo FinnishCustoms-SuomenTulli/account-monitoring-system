@@ -24,6 +24,78 @@ fin.sec.001.01 alisanoma / submessage
       <td ></td>
     </tr>
     <tr>
+      <td >&nbsp;StmtGnlDtls</td>
+      <td>2</td>
+      <td >1..1</td>
+      <td >StatementDetails</td>
+      <td ></td>
+      <td ></td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;&nbsp;StmtDtTm</td>
+      <td>3</td>
+      <td >1..1</td>
+      <td >ISODateTime</td>
+      <td >Date and time of the response</td>
+      <td >Vastauksen päivämäärä ja kellonaika</td>
+      <td ></td>
+    </tr>
+    <tr>  
+      <td >&nbsp;AcctSvcr</td>
+      <td>2</td>
+      <td >1..1</td>
+      <td >PartyIdentification136</td>
+      <td ></td>
+      <td ></td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;&nbsp;Id</td>
+      <td>3</td>
+      <td >1..1</td>
+      <td >PartyIdentification120Choice</td>
+      <td ></td>
+      <td ></td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;&nbsp;&nbsp;AnyBIC</td>
+      <td>4</td>
+      <td >1..1</td>
+      <td >AnyBICDec2014Identifier</td>
+      <td >BIC of the finance institution</td>
+      <td >Finanssilaitoksen BIC</td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;SfkpgAcct</td>
+      <td>2</td>
+      <td >1..1</td>
+      <td >SecuritiesAccount26</td>
+      <td ></td>
+      <td ></td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;&nbsp;Id</td>
+      <td>3</td>
+      <td >1..1</td>
+      <td >Max35Text</td>
+      <td >Account number of the securities account. If the account number is over 35 characters long, the value is set as 1 and the actual account number is in field SfkpgAcct/Nm.</td>
+      <td >Arvopaperitilin tilinumero. Jos tilinumero on yli 35 merkkiä pitkä, asetetaan arvoksi 1 ja tilinumero annetaan SfkpgAcct/Nm kentässä.</td>
+      <td ></td>
+    </tr>
+    <tr>
+      <td >&nbsp;&nbsp;Nm</td>
+      <td>3</td>
+      <td >0..1</td>
+      <td >Max70Text</td>
+      <td >If the requested account number is over 35 characters long, the account number is reported here. Otherwise the field is not used.</td>
+      <td >Jos tilinumero on yli 35 merkkiä pitkä, se annetaan tässä kentässä. Muulloin kenttää ei käytetä.</td>
+      <td ></td>
+    </tr>
+    <tr>
       <td >&nbsp;RghtsRstrs</td>
       <td>2</td>
       <td >0..1</td>
