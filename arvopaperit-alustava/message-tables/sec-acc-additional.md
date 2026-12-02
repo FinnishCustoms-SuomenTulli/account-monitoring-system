@@ -192,7 +192,7 @@ fin.sec.001.01 alisanoma / submessage
       <td >Max70Text</td>
       <td ></td>
       <td >Jos tilinumero on yli 34 merkkiä pitkä, se annetaan tässä kentässä. Muulloin kenttää ei käytetä.</td>
-      <td ></td>
+      <td >If the account number is over 34 characters long, the account number is reported here. Otherwise the field is not used.</td>
     </tr>
     <tr>
       <td >&nbsp;CashBalance</td>
